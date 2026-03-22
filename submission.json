@@ -1,0 +1,9 @@
+{
+  "testUser": {
+    "email": "testuser@example.com",
+    "password": "password123"
+  },
+  "testMFASecret": {
+    "base32": "JBSWY3DPEHPK3PXP"
+  }
+}
